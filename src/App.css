@@ -1,0 +1,215 @@
+
+/* ===== Global Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* ===== Main Background ===== */
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at top left, #dbeafe, transparent 40%),
+    linear-gradient(135deg, #eff6ff, #eef2ff, #f8fafc);
+}
+
+/* ===== Main Container ===== */
+.container {
+  width: 100%;
+  max-width: 780px;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(30, 64, 175, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.header h1 {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.header p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* ===== Form Grid ===== */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+/* ===== Form Groups ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+}
+
+/* ===== Input Fields ===== */
+.form-group input {
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:hover {
+  border-color: #93c5fd;
+  background: #ffffff;
+}
+
+.form-group input:focus {
+  border-color: #3b82f6;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+/* ===== Submit Button ===== */
+button {
+  width: 100%;
+  height: 54px;
+  margin-top: 32px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ===== Error Message ===== */
+.error {
+  margin-top: 20px;
+  padding: 13px 16px;
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== Prediction Result ===== */
+.result {
+  margin-top: 30px;
+  padding: 28px 20px;
+  text-align: center;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #eff6ff, #eef2ff);
+  border: 1px solid #bfdbfe;
+  animation: slideUp 0.5s ease;
+}
+
+.result h2 {
+  font-size: 19px;
+  color: #334155;
+  margin-bottom: 14px;
+}
+
+.result p {
+  font-size: 34px;
+  font-weight: 800;
+  color: #2563eb;
+  letter-spacing: -0.5px;
+  overflow-wrap: anywhere;
+}
+
+/* ===== Animation ===== */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  .app {
+    padding: 20px 12px;
+    align-items: flex-start;
+  }
+
+  .container {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+
+  .result p {
+    font-size: 27px;
+  }
+}
